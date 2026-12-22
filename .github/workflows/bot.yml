@@ -13,12 +13,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - server: skdke
+          - server: server-1
             cardData: "DONT JOIN! I AM AFK!"
-          - server: oneblock-2
-            cardData: "DONT JOIN! I AM AFK! #2"
-          - server: oneblock-3
-            cardData: "DONT JOIN! I AM AFK #3"
+          - server: server-3
+            cardData: "DONT JOIN! I AM AFK! #3"
+          - server: server-4
+            cardData: "DONT JOIN! I AM AFK! #4"
+          - server: server-5
+            cardData: "DONT JOIN! I AM AFK! #5"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
